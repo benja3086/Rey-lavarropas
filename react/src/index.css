@@ -1,0 +1,82 @@
+/* Barra superior */
+.navbar {
+  background: white;
+  border-bottom: 1px solid #e0e0e0;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: sans-serif;
+  position: relative;
+  z-index: 10;
+}
+
+.navbar h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #0f766e; /* Verde */
+}
+
+/* Menú principal */
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  margin: 0;
+  padding: 0;
+  font-weight: 500;
+  color: #444;
+}
+
+.menu li {
+  position: relative;
+  cursor: pointer;
+}
+
+.menu li:hover {
+  color: #0f766e;
+}
+
+/* Mega menú */
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 12px;
+  background: white;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  display: flex;
+  width: 800px;
+  padding: 24px;
+  gap: 32px;
+  border-radius: 8px;
+  z-index: 20;
+}
+
+.columna h3 {
+  font-size: 13px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+}
+
+.columna ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.columna a {
+  display: block;
+  color: #666;
+  text-decoration: none;
+  margin-bottom: 8px;
+  font-size: 14px;
+  transition: color 0.2s ease;
+}
+
+.columna a:hover {
+  color: #0f766e;
+}
